@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpriteAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 0
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 24a2efe01a33f9f4ab4745741d86398a: -2093411896
+    - 24a2efe01a33f9f4ab4745741d86398a: -322276638
+    - 24a2efe01a33f9f4ab4745741d86398a: -1139597287
+    - 24a2efe01a33f9f4ab4745741d86398a: -638561737
+    - 24a2efe01a33f9f4ab4745741d86398a: -1770727284
+    - 24a2efe01a33f9f4ab4745741d86398a: -1711856283
+    - 24a2efe01a33f9f4ab4745741d86398a: -768038157
+    - 24a2efe01a33f9f4ab4745741d86398a: -1566918177
+    - 24a2efe01a33f9f4ab4745741d86398a: 916042118
+    - 24a2efe01a33f9f4ab4745741d86398a: 751382243
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: -2093411896, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -322276638, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -1139597287, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -638561737, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -1770727284, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -1711856283, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -768038157, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: -1566918177, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: 916042118, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  - {fileID: 751382243, guid: 24a2efe01a33f9f4ab4745741d86398a, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - temptileset_9
+  - temptileset_2
+  - temptileset_3
+  - temptileset_0
+  - temptileset_1
+  - temptileset_6
+  - temptileset_5
+  - temptileset_10
+  - temptileset_15
+  - temptileset_14
+  m_RenderDataMap: {}
+  m_Tag: SpriteAtlas
+  m_IsVariant: 0

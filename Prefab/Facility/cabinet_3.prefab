@@ -1,0 +1,2559 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6268525860259730477
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4013026696612641494}
+  - component: {fileID: 7035629047503774642}
+  - component: {fileID: 8432172972982104534}
+  - component: {fileID: 3453070745502163437}
+  - component: {fileID: 4529083839379183955}
+  - component: {fileID: 6290618265179747623}
+  - component: {fileID: 4855290881143180906}
+  - component: {fileID: 5357552912790563804}
+  - component: {fileID: 5782259473411324649}
+  - component: {fileID: 8341515193386607920}
+  m_Layer: 0
+  m_Name: cabinet_3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4013026696612641494
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3230286877061652709}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &7035629047503774642
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 4f935b17ca3c4d84fbcb73997407334c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 4}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!50 &8432172972982104534
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 12
+  m_LinearDrag: 8
+  m_AngularDrag: 25
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &3453070745502163437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 183748dd497aa473a98ff0cd8cb67fc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 1073741824
+  uniqueID: 7413985501744017943
+  updateError: 1
+  checkTime: 0.2
+--- !u!114 &4529083839379183955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69becd2aeff25864a9ca1236ca6ee574, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  healSnapshot: {fileID: 0}
+  overrideSharpness: 0
+  paintMultiplier: 1
+  solidRange: 0
+  pixels: 2
+  indestructible: 0
+  monitorPixels: 0
+  ready: 1
+  alphaData:
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4294967295
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257718
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257718
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257462
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257718
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257718
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257462
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256674
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256940
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278256675
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278257719
+  - serializedVersion: 2
+    rgba: 4278258505
+  - serializedVersion: 2
+    rgba: 4278256152
+  alphaWidth: 16
+  alphaHeight: 64
+  alphaCount: 1024
+  originalAlphaCount: 1024
+  alphaOffset: {x: -0.5, y: -2}
+  alphaScale: {x: 1, y: 4}
+  alphaSharpness: 1
+  shape: {fileID: 1282201881, guid: d37c5f3f08da897499561232c825b213, type: 3}
+  overrideTexture: {fileID: 0}
+  solidRangeMask: {fileID: 0}
+  channels: 0
+  cropSprite: 1
+  rebuildInGame: 0
+  rebuildOptimizeCount: 0
+  originalSprite: {fileID: 1282201881, guid: d37c5f3f08da897499561232c825b213, type: 3}
+  clonedSprite: {fileID: 0}
+--- !u!114 &6290618265179747623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b90d1d97343bc54f85bd20e7b30cffd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  Flammable: 1
+  LootTable: {fileID: 0}
+  BurningFeedback: {fileID: 928688477968253092, guid: b3a3100c5a9ac8b41a571b5d0f154a74,
+    type: 3}
+  DestructedFeedback: {fileID: 0}
+  DestructedRatio: 0.2
+  AlphaShape: {fileID: 0}
+--- !u!114 &4855290881143180906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d918c10c2da97ca43bd06e9a049bd15b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  density: 1
+  material: {fileID: 0}
+  isTrigger: 0
+  usedByEffector: 0
+  usedByComposite: 1
+  child: {fileID: 7435104711146349863}
+  awoken: 1
+  cellSize: 64
+  straighten: 0.2
+  cellRow: 1
+  cellCol: 1
+  cellSiz: 64
+  cells:
+  - Shapes:
+    - Collider: {fileID: 6089007974358522071}
+      Outside:
+        Points:
+        - {x: -255, y: 0}
+        - {x: -255, y: 16065}
+        - {x: -255, y: 255}
+        Left: {x: -255, y: 255}
+      Holes: []
+    - Collider: {fileID: 7833376544189313421}
+      Outside:
+        Points:
+        - {x: 0, y: -127}
+        - {x: -127, y: 0}
+        - {x: -127, y: 16065}
+        - {x: 3825, y: 16065}
+        - {x: 3825, y: 0}
+        - {x: 3825, y: -127}
+        - {x: 255, y: -127}
+        Left: {x: -127, y: 16065}
+      Holes: []
+--- !u!66 &5357552912790563804
+CompositeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_GeometryType: 1
+  m_GenerationType: 0
+  m_EdgeRadius: 0
+  m_ColliderPaths:
+  - m_Collider: {fileID: 6089007974358522071}
+    m_ColliderPaths: []
+  - m_Collider: {fileID: 7833376544189313421}
+    m_ColliderPaths:
+    - - X: 4687500
+        Y: 19687502
+      - X: -4998774
+        Y: 19687502
+      - X: -4998774
+        Y: -19687500
+      - X: -4687500
+        Y: -19998774
+      - X: 4687500
+        Y: -19998774
+  m_CompositePaths:
+    m_Paths:
+    - - {x: 0.4687207, y: -1.9998775}
+      - {x: 0.4687207, y: 1.9687502}
+      - {x: -0.4998774, y: 1.9687208}
+      - {x: -0.4998698, y: -1.9687576}
+      - {x: -0.4687392, y: -1.9998775}
+  m_VertexDistance: 0.0005
+  m_OffsetDistance: 0.00005
+  m_UseDelaunayMesh: 0
+  m_CompositeGameObject: {fileID: 6268525860259730477}
+--- !u!114 &5782259473411324649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ceffbe7e1ce864d9a1da5e2c6ff1fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  Draggable: 1
+--- !u!114 &8341515193386607920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6268525860259730477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5783dbbad6a59184fa58aa75d79bcc02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shadowType: 1
+  shadowLayer: 1
+  shadowDistance: 0
+  shadowDistanceMin: 0.5
+  shadowDistanceMax: 1
+  shadowTranslucency: 0
+  maskType: 0
+  maskLit: 0
+  maskPivot: 0
+  maskLayer: 0
+  maskLitCustom: 1
+  bumpMapMode:
+    type: 0
+    textureType: 0
+    texture: {fileID: 0}
+    sprite: {fileID: 0}
+    invertX: 0
+    invertY: 0
+    depth: 1
+    spriteRenderer: {fileID: 7035629047503774642}
+  mainShape:
+    shadowType: 1
+    maskType: 0
+    maskPivot: 0
+    transform: {fileID: 4013026696612641494}
+--- !u!1 &7435104711146349863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3230286877061652709}
+  - component: {fileID: 6089007974358522071}
+  - component: {fileID: 7833376544189313421}
+  m_Layer: 0
+  m_Name: Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3230286877061652709
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7435104711146349863}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.46875, y: -1.96875, z: 0}
+  m_LocalScale: {x: 0.00024509805, y: 0.00024509805, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4013026696612641494}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &6089007974358522071
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7435104711146349863}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: -255, y: 0}
+      - {x: -255, y: 16065}
+      - {x: -255, y: 255}
+  m_UseDelaunayMesh: 0
+--- !u!60 &7833376544189313421
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7435104711146349863}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0, y: -127}
+      - {x: -127, y: 0}
+      - {x: -127, y: 16065}
+      - {x: 3825, y: 16065}
+      - {x: 3825, y: 0}
+      - {x: 3825, y: -127}
+      - {x: 255, y: -127}
+  m_UseDelaunayMesh: 0

@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2704097106300565979
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 480
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 320
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 5.0019865
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -46.218826
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1844952856738023905, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3453864674396683049, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1485627958, guid: bbc7fd685a2379d41bd503be4ed0eac4,
+        type: 3}
+    - target: {fileID: 4157520067861536346, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4464800027387493391, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4464800027387493391, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4464800027387493391, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837195597021533056, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_Name
+      value: Credits
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837195597021533056, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6544634153520723029, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: lse
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6544634153520723029, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: serializationData.Prefab
+      value: 
+      objectReference: {fileID: 6544634153520723029, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+    - target: {fileID: 7565468476140983777, guid: 8dc86435ffd2ac245a16509d803a3b27,
+        type: 3}
+      propertyPath: m_text
+      value: "Textures\nalexkovacsart - 100 Free Pixel Art Foods!\nHenry Software
+        -  Free Pixel Food!\nJan Barboza | GGCoffee - Foods, Potions & Coins\nghostpixxells
+        - Free Pixel foods\n\nAudio\n\u7518\u8336\u306E\u97F3\u697D\u5DE5\u623F\nDOVA-SYNDROME\nArtninja\npixabay"
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 9155701255149333674, guid: 8dc86435ffd2ac245a16509d803a3b27, type: 3}
+    - {fileID: 6544634153520723029, guid: 8dc86435ffd2ac245a16509d803a3b27, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8dc86435ffd2ac245a16509d803a3b27, type: 3}

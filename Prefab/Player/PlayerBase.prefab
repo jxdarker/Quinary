@@ -1,0 +1,5120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1790328835693532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4319614708212260}
+  - component: {fileID: 50838826569141916}
+  - component: {fileID: 5214907954665274093}
+  - component: {fileID: 4458591790828109189}
+  - component: {fileID: 2384493385886771159}
+  - component: {fileID: 1698629790150760097}
+  - component: {fileID: 6257030012546818255}
+  - component: {fileID: 909281619}
+  - component: {fileID: 909281640}
+  - component: {fileID: 7287725238725374942}
+  - component: {fileID: 6402027276288799767}
+  - component: {fileID: 784568743888418405}
+  - component: {fileID: 54858499}
+  - component: {fileID: 54858515}
+  - component: {fileID: 54858516}
+  - component: {fileID: 5383182608148257463}
+  - component: {fileID: 3409433306172025918}
+  - component: {fileID: 6061173458691862845}
+  - component: {fileID: 3228705215020366649}
+  - component: {fileID: 628250700419910531}
+  - component: {fileID: 3680961832683546298}
+  - component: {fileID: 2685585434058802376}
+  - component: {fileID: 3515752992631712203}
+  - component: {fileID: 1313902877266060341}
+  m_Layer: 13
+  m_Name: PlayerBase
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4319614708212260
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4417269262889042}
+  - {fileID: 707099404}
+  - {fileID: 1079679133}
+  - {fileID: 7448060192287171236}
+  - {fileID: 4927325460783110241}
+  - {fileID: 3527677762862372529}
+  - {fileID: 4958807678020465568}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &50838826569141916
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 2
+  m_LinearDamping: 10
+  m_AngularDamping: 0
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!114 &5214907954665274093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 961a8e301353f914aae1e71952042cfd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 11400000, guid: 83fc4da39a9739243898146c6d0ee407, type: 2}
+    - {fileID: 11400000, guid: 001eae6b8abc17f4e99937ae8c4b92ef, type: 2}
+    - {fileID: 11400000, guid: 5b786721dbbe80943b418142c631a823, type: 2}
+    - {fileID: 11400000, guid: cf781a852c5d2f740bb9cf890e240400, type: 2}
+    - {fileID: 11400000, guid: bea67c80e5aa4f146b40cdb8420560b4, type: 2}
+    - {fileID: 11400000, guid: c9dbdaa4cc02be24ab9af26a469fa6b8, type: 2}
+    - {fileID: 11400000, guid: 631cb63cae663b84ebcef74f68b3241a, type: 2}
+    - {fileID: 11400000, guid: 92124799bcfd24a44a57052c58cb9375, type: 2}
+    - {fileID: 11400000, guid: 95b9482ad0799204da47658041b5f8d1, type: 2}
+    - {fileID: 11400000, guid: 105ca5718bcef6047a7123395dde37ca, type: 2}
+    - {fileID: 11400000, guid: b53a52fd77679174192e45bc8da748db, type: 2}
+    - {fileID: 11400000, guid: 2cf92181719b65c4caf4b1d8557fefa6, type: 2}
+    - {fileID: 11400000, guid: f66009a283c74474cb54427a8b8d75f9, type: 2}
+    - {fileID: 11400000, guid: 91f132464e98f3444944cd42e14e262b, type: 2}
+    - {fileID: 11400000, guid: 70f91d297554a314d98fb6b6b6b08285, type: 2}
+    - {fileID: 11400000, guid: a199ac1e6ebfbc14ab1debe7f88417f1, type: 2}
+    - {fileID: 11400000, guid: 54c3e8c0cd51fcc4ca83398f84e14760, type: 2}
+    - {fileID: 11400000, guid: 55bd7c2236ad2a84bbcda9ab4418bc18, type: 2}
+    - {fileID: 11400000, guid: 47a0650a51f357140a6c2630ca878194, type: 2}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: _storage
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[ItemStorage, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 1|ItemStorage, Assembly-CSharp
+    - Name: Items
+      Entry: 7
+      Data: 2|ItemStack[,], Assembly-CSharp
+    - Name: 
+      Entry: 12
+      Data: 6
+    - Name: ranks
+      Entry: 1
+      Data: 1|6
+    - Name: 
+      Entry: 7
+      Data: 3|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 0
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 4|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 5|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 1
+    - Name: modifications
+      Entry: 7
+      Data: 6|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 7|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 2
+    - Name: modifications
+      Entry: 7
+      Data: 8|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 9|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 3
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 10|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 7
+      Data: 11|ChipTag, Assembly-CSharp
+    - Name: Patterns
+      Entry: 7
+      Data: 12|Pattern[,], Assembly-CSharp
+    - Name: 
+      Entry: 12
+      Data: 256
+    - Name: ranks
+      Entry: 1
+      Data: 16|16
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Unions
+      Entry: 7
+      Data: 13|System.Collections.Generic.Dictionary`2[[SpecifiedColor, Assembly-CSharp],[Union,
+        Assembly-CSharp]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 14|System.Collections.Generic.EnumEqualityComparer`1[[SpecifiedColor,
+        Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 8
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 0
+    - Name: $v
+      Entry: 7
+      Data: 15|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 16|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 1
+    - Name: $v
+      Entry: 7
+      Data: 17|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 18|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 2
+    - Name: $v
+      Entry: 7
+      Data: 19|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 20|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 3
+    - Name: $v
+      Entry: 7
+      Data: 21|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 22|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 4
+    - Name: $v
+      Entry: 7
+      Data: 23|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 24|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 5
+    - Name: $v
+      Entry: 7
+      Data: 25|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 26|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 6
+    - Name: $v
+      Entry: 7
+      Data: 27|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 28|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 7
+    - Name: $v
+      Entry: 7
+      Data: 29|Union, Assembly-CSharp
+    - Name: ParamType
+      Entry: 3
+      Data: 0
+    - Name: Data
+      Entry: 7
+      Data: 30|System.Int32, mscorlib
+    - Name: 
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 31|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 4
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 32|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 33|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 5
+    - Name: modifications
+      Entry: 7
+      Data: 34|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 35|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 6
+    - Name: modifications
+      Entry: 7
+      Data: 36|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 37|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 7
+    - Name: modifications
+      Entry: 7
+      Data: 38|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 39|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 8
+    - Name: modifications
+      Entry: 7
+      Data: 40|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 41|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 9
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 42|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 43|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 10
+    - Name: modifications
+      Entry: 7
+      Data: 44|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 45|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 12
+    - Name: modifications
+      Entry: 7
+      Data: 46|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 47|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 13
+    - Name: modifications
+      Entry: 7
+      Data: 48|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 49|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 14
+    - Name: modifications
+      Entry: 7
+      Data: 50|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 51|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 15
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 52|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 53|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 16
+    - Name: modifications
+      Entry: 7
+      Data: 54|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 55|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 17
+    - Name: modifications
+      Entry: 7
+      Data: 56|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 57|ItemStack, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 18
+    - Name: amount
+      Entry: 3
+      Data: 1
+    - Name: tags
+      Entry: 7
+      Data: 58|System.Collections.Generic.List`1[[ItemTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 59|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 16
+    - Name: modifications
+      Entry: 7
+      Data: 60|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 61|ItemTags.PartTag, Assembly-CSharp
+    - Name: definition
+      Entry: 10
+      Data: 17
+    - Name: modifications
+      Entry: 7
+      Data: 62|System.Collections.Generic.List`1[[Modification, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: materialDefinition
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Whitelist
+      Entry: 3
+      Data: 1
+    - Name: Blacklist
+      Entry: 3
+      Data: 0
+    - Name: DropIfCloseGui
+      Entry: 5
+      Data: false
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 63|ItemStorage, Assembly-CSharp
+    - Name: Items
+      Entry: 7
+      Data: 64|ItemStack[,], Assembly-CSharp
+    - Name: 
+      Entry: 12
+      Data: 20
+    - Name: ranks
+      Entry: 1
+      Data: 4|5
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Whitelist
+      Entry: 3
+      Data: 0
+    - Name: Blacklist
+      Entry: 3
+      Data: 0
+    - Name: DropIfCloseGui
+      Entry: 5
+      Data: false
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 65|ItemStorage, Assembly-CSharp
+    - Name: Items
+      Entry: 7
+      Data: 66|ItemStack[,], Assembly-CSharp
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: ranks
+      Entry: 1
+      Data: 1|4
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 6
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Whitelist
+      Entry: 3
+      Data: 2
+    - Name: Blacklist
+      Entry: 3
+      Data: 0
+    - Name: DropIfCloseGui
+      Entry: 5
+      Data: false
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  _nowMainHolding: 0
+  _nowOffHolding: 0
+  _previousMainHolding: 0
+  _previousOffHolding: 0
+  IsMainDraw: 0
+  IsOffDraw: 0
+  IsHandMorph: 0
+  IsFeetMorph: 0
+  MainItemIndex: 0
+  OffItemIndex: 0
+  ModeIndex: 0
+  MainUsingTime: 0
+--- !u!114 &4458591790828109189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ed043735747fa34d8190573c308459d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: Flags
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[FlowTag, Assembly-CSharp]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  CurrentPosition: {x: 0, y: 0}
+  fsm: {fileID: 7287725238725374942}
+  ExtraPower: 0
+  ReductionPressure: 0
+  MaxReductionPressure: 20
+--- !u!114 &2384493385886771159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fec3dcb9bdd97ce4fa100916729bc96c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: EffectList
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[EffectInstance, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  PreventEffects: []
+--- !u!114 &1698629790150760097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dced418deb4f17418b0c51f197148ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: defenseStats
+      Entry: 7
+      Data: DefenseStats, Assembly-CSharp
+    - Name: Defense
+      Entry: 7
+      Data: 0|System.Collections.Generic.Dictionary`2[[DamageType, Assembly-CSharp],[System.Int32,
+        mscorlib]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 1|System.Collections.Generic.EnumEqualityComparer`1[[DamageType, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Transform
+      Entry: 7
+      Data: 2|System.Collections.Generic.Dictionary`2[[DamageType, Assembly-CSharp],[System.ValueTuple`2[[DamageType,
+        Assembly-CSharp],[System.Int32, mscorlib]], mscorlib]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 3|System.Collections.Generic.EnumEqualityComparer`1[[DamageType, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Posts
+      Entry: 7
+      Data: 4|System.Collections.Generic.List`1[[SellingPost, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: StatsModifiers
+      Entry: 7
+      Data: 5|System.Collections.Generic.List`1[[System.ValueTuple`2[[StatsModifier,
+        Assembly-CSharp],[System.Object, mscorlib]], mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  Health: 100
+  MaximumHealth: 100
+  DebuffType: 2
+  Power: 0
+  Fuel: 0
+  MaximumFuel: 0
+  MaximumPower: 0
+  ConsumeTimePerFuel: 0
+  SupplyTimePerPower: 0
+  BaseConsumeTimePerPower: 0
+  Money: 40
+  Missions: []
+  OnHitFeedback: {fileID: 0}
+  Strength: 0
+  Agility: 2
+  Dexterity: 0
+  Weight: 0
+  Mentality: 0
+--- !u!114 &6257030012546818255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12eaba5060be2c441ae23b5773c12987, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  MousePos: {x: 0, y: 0}
+  MouseWorldPos: {x: 0, y: 0}
+  MovingDirection: {x: 0, y: 0}
+  Owner: {fileID: 0}
+  InputAction: {fileID: 909281619}
+  VActionIcon: {fileID: 0}
+  Shift: 0
+  Ctrl: 0
+--- !u!114 &909281619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Actions: {fileID: -944628639613478452, guid: 52496460284d21b4ab3bb2d7a1d52109,
+    type: 3}
+  m_NotificationBehavior: 0
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInputEntity, Assembly-CSharp
+        m_MethodName: OffHandRight
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents:
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: Move
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: da538372-968a-4153-9749-4db068d944ab
+    m_ActionName: 'Default/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: OpenInventory
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 66715b41-7206-4b4d-af16-437acb03e15e
+    m_ActionName: 'Default/Inventory[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: OpenPhone
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 36018e0c-2226-45b2-b9dd-b88553f784cf
+    m_ActionName: Default/Phone
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: CloseGui
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 2451c1d8-63ab-4e79-85dd-93a489ca4268
+    m_ActionName: 'Default/Back[/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: Left
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: e5a840de-9de4-4e44-9d2f-0fca15885157
+    m_ActionName: 'Default/SwitchRow[/Keyboard/leftArrow,/Keyboard/rightArrow]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: Right
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 7fdfedf5-4968-4899-b55e-753f5bbe6797
+    m_ActionName: 'Default/SwitchColumn[/Keyboard/downArrow,/Keyboard/upArrow]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: Vision
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 33e78c19-8880-4dc1-a4fe-78cce7094f07
+    m_ActionName: 'Default/Aim[/Mouse/position]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInput, Assembly-CSharp
+        m_MethodName: Use
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 0760e1fd-8648-47ce-a1d9-6131872168d1
+    m_ActionName: 'Default/Use[/Mouse/leftButton]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInputEntity, Assembly-CSharp
+        m_MethodName: InteractWithFacility
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 27be83e1-0ec3-4892-9f0b-318d367d0281
+    m_ActionName: 'Player/Interact[/Keyboard/f]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: c0baa9fd-6990-445a-8221-7d2502f0a420
+    m_ActionName: 'Player/Toss[/Keyboard/q]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8bcc2744-cca9-4876-9487-112ba66d73ea
+    m_ActionName: 'Player/PickUp[/Keyboard/g]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: e043c8ad-f5e8-468d-878a-2e82157d3d1f
+    m_ActionName: 'Player/SubHandUse[/Mouse/rightButton]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: d7beb814-c307-49e7-943c-31801b79ae48
+    m_ActionName: 'Player/MorphHand[/Keyboard/o]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 4f0720c7-6857-4b4f-803c-b91b1f73fe85
+    m_ActionName: 'Player/MorphFeet[/Keyboard/p]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 8550e5c7-cac1-491a-890c-f083295691c2
+    m_ActionName: Player/SubHandLeft
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6257030012546818255}
+        m_TargetAssemblyTypeName: PlayerInputEntity, Assembly-CSharp
+        m_MethodName: OffHandRight
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 3f2e767e-5a0c-4378-8b84-2f01b98633ac
+    m_ActionName: Player/SubHandRight
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: Map
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
+--- !u!114 &909281640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d87de10093c73743b26bfa7b7c52c6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsFlying: 0
+  BaseSpeed: 6
+  BaseDrag: 2
+--- !u!114 &7287725238725374942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1384774831, guid: e743331561ef77147ae48cda9bcb8209, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fsm:
+    dataVersion: 2
+    usedInTemplate: {fileID: 0}
+    name: CircuitCompiler
+    startState: Stop
+    states:
+    - name: Stop
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 70
+        y: 125
+        width: 106
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: OnFlowBegin
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: "\u6D41\u5165"
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames: []
+        customNames: []
+        actionEnabled: 
+        actionIsOpen: 
+        actionStartIndex: 
+        actionHashCodes: 
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams: []
+        fsmObjectParams: []
+        fsmVarParams: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 
+        arrayParamSizes: 
+        arrayParamTypes: []
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 
+        paramName: []
+        paramDataPos: 
+        paramByteDataSize: 
+    - name: "\u6D41\u5165"
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 59.15625
+        y: 227.07812
+        width: 107
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: OnFlowFinish
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: "\u63DB\u4E0B\u4E00\u500B"
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: OnFlowing
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCircuitCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 00000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 000000000000000000000000000000000000000001000000
+        paramByteDataSize: 000000000000000000000000000000000100000001000000
+    - name: "\u63DB\u4E0B\u4E00\u500B"
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 247
+        y: 134
+        width: 100
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: FINISHED
+          isSystemEvent: 1
+          isGlobal: 0
+        toState: "\u6D41\u5165"
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: FlowToNext
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCellularCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 00000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 000000000000000000000000000000000000000001000000
+        paramByteDataSize: 000000000000000000000000000000000100000001000000
+    events:
+    - name: FINISHED
+      isSystemEvent: 1
+      isGlobal: 0
+    - name: OnFlowBegin
+      isSystemEvent: 0
+      isGlobal: 0
+    - name: OnFlowEnd
+      isSystemEvent: 0
+      isGlobal: 0
+    - name: OnFlowFinish
+      isSystemEvent: 0
+      isGlobal: 0
+    globalTransitions:
+    - fsmEvent:
+        name: OnFlowEnd
+        isSystemEvent: 0
+        isGlobal: 0
+      toState: Stop
+      linkStyle: 0
+      linkConstraint: 0
+      linkTarget: 0
+      colorIndex: 0
+    variables:
+      floatVariables: []
+      intVariables: []
+      boolVariables: []
+      stringVariables: []
+      vector2Variables: []
+      vector3Variables: []
+      colorVariables: []
+      rectVariables: []
+      quaternionVariables: []
+      gameObjectVariables: []
+      objectVariables: []
+      materialVariables: []
+      textureVariables: []
+      arrayVariables: []
+      enumVariables: []
+      categories:
+      - 
+      variableCategoryIDs: 
+    description: 
+    docUrl: 
+    showStateLabel: 0
+    maxLoopCount: 0
+    watermark: 
+    password: 
+    locked: 0
+    manualUpdate: 0
+    outVariableIndices: 
+    keepDelayedEventsOnStateExit: 0
+    preprocessed: 0
+    ExposedEvents: []
+    OutputEvents: []
+    RestartOnEnable: 1
+    ResetVariablesOnEnable: 0
+    EnableDebugFlow: 0
+    EnableBreakpoints: 1
+    editorFlags: 225
+    activeStateName: 
+    mouseEvents: 0
+    handleLevelLoaded: 0
+    handleTriggerEnter2D: 0
+    handleTriggerExit2D: 0
+    handleTriggerStay2D: 0
+    handleCollisionEnter2D: 0
+    handleCollisionExit2D: 0
+    handleCollisionStay2D: 0
+    handleTriggerEnter: 0
+    handleTriggerExit: 0
+    handleTriggerStay: 0
+    handleCollisionEnter: 0
+    handleCollisionExit: 0
+    handleCollisionStay: 0
+    handleParticleCollision: 0
+    handleControllerColliderHit: 0
+    handleJointBreak: 0
+    handleJointBreak2D: 0
+    handleOnGUI: 0
+    handleFixedUpdate: 0
+    handleLateUpdate: 0
+    handleApplicationEvents: 0
+    handleUiEvents: 0
+    handleLegacyNetworking: 0
+    handleAnimatorMove: 0
+    handleAnimatorIK: 0
+  fsmTemplate: {fileID: 0}
+  eventHandlerComponentsAdded: 0
+--- !u!95 &6402027276288799767
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 37835d01ffe1997478bd03129f9ddb56, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &784568743888418405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1384774831, guid: e743331561ef77147ae48cda9bcb8209, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fsm:
+    dataVersion: 2
+    usedInTemplate: {fileID: 0}
+    name: TriggerButton
+    startState: PlayerInput
+    states:
+    - name: PlayerInput
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 50
+        y: 116
+        width: 100
+        height: 80
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: Yellow
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: Yellow
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      - fsmEvent:
+          name: Green
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: Green
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      - fsmEvent:
+          name: Red
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: Red
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      - fsmEvent:
+          name: Blue
+          isSystemEvent: 0
+          isGlobal: 0
+        toState: Blue
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.GetKeyDown
+        - HutongGames.PlayMaker.Actions.GetKeyDown
+        - HutongGames.PlayMaker.Actions.GetKeyDown
+        - HutongGames.PlayMaker.Actions.GetKeyDown
+        customNames:
+        - 
+        - 
+        - 
+        - 
+        actionEnabled: 01010101
+        actionIsOpen: 01010101
+        actionStartIndex: 00000000030000000600000009000000
+        actionHashCodes: ff77a904ff77a904ff77a904ff77a904
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams: []
+        fsmObjectParams: []
+        fsmVarParams: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams:
+        - useVariable: 1
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: 0
+        - useVariable: 1
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: 0
+        - useVariable: 1
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: 0
+        - useVariable: 1
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: 0
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams:
+        - Red
+        - Green
+        - Yellow
+        - Blue
+        byteData: 75000000690000006f00000070000000
+        arrayParamSizes: 
+        arrayParamTypes: []
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 070000001700000011000000070000001700000011000000070000001700000011000000070000001700000011000000
+        paramName:
+        - key
+        - sendEvent
+        - storeResult
+        - key
+        - sendEvent
+        - storeResult
+        - key
+        - sendEvent
+        - storeResult
+        - key
+        - sendEvent
+        - storeResult
+        paramDataPos: 0000000000000000000000000400000001000000010000000800000002000000020000000c0000000300000003000000
+        paramByteDataSize: 040000000000000000000000040000000000000000000000040000000000000000000000040000000000000000000000
+    - name: Yellow
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 232
+        y: 54.992188
+        width: 100
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: FINISHED
+          isSystemEvent: 1
+          isGlobal: 0
+        toState: PlayerInput
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: TriggerButton
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCircuitCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: SkillColor
+          useVariable: 0
+          type: 14
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 01000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c00000027000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - 
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 00000000000000000000000000000000010000000000000001000000
+        paramByteDataSize: 00000000000000000000000000000000000000000100000001000000
+    - name: Green
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 230
+        y: 116
+        width: 100
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: FINISHED
+          isSystemEvent: 1
+          isGlobal: 0
+        toState: PlayerInput
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: TriggerButton
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCircuitCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: SkillColor
+          useVariable: 0
+          type: 14
+          floatValue: 0
+          intValue: 2
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 01000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c00000027000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - 
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 00000000000000000000000000000000010000000000000001000000
+        paramByteDataSize: 00000000000000000000000000000000000000000100000001000000
+    - name: Red
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 232
+        y: 175
+        width: 100
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: FINISHED
+          isSystemEvent: 1
+          isGlobal: 0
+        toState: PlayerInput
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: TriggerButton
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCircuitCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: SkillColor
+          useVariable: 0
+          type: 14
+          floatValue: 0
+          intValue: 1
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 01000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c00000027000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - 
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 00000000000000000000000000000000010000000000000001000000
+        paramByteDataSize: 00000000000000000000000000000000000000000100000001000000
+    - name: Blue
+      description: 
+      colorIndex: 0
+      position:
+        serializedVersion: 2
+        x: 232.26562
+        y: 238.13281
+        width: 100
+        height: 32
+      isBreakpoint: 0
+      isSequence: 0
+      hideUnused: 0
+      transitions:
+      - fsmEvent:
+          name: FINISHED
+          isSystemEvent: 1
+          isGlobal: 0
+        toState: PlayerInput
+        linkStyle: 0
+        linkConstraint: 0
+        linkTarget: 0
+        colorIndex: 0
+      actionData:
+        actionNames:
+        - HutongGames.PlayMaker.Actions.CallMethod
+        customNames:
+        - 
+        actionEnabled: 01
+        actionIsOpen: 01
+        actionStartIndex: 00000000
+        actionHashCodes: ca51e900
+        unityObjectParams: []
+        fsmGameObjectParams: []
+        fsmOwnerDefaultParams: []
+        animationCurveParams: []
+        functionCallParams: []
+        fsmTemplateControlParams: []
+        fsmEventTargetParams: []
+        fsmPropertyParams: []
+        layoutOptionParams: []
+        fsmStringParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          value: TriggerButton
+        fsmObjectParams:
+        - useVariable: 0
+          name: 
+          tooltip: 
+          showInInspector: 0
+          networkSync: 0
+          typeName: PlayerCircuitCompiler
+          value: {fileID: 4458591790828109189}
+        fsmVarParams:
+        - variableName: 
+          objectType: SkillColor
+          useVariable: 0
+          type: 14
+          floatValue: 0
+          intValue: 3
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        - variableName: 
+          objectType: 
+          useVariable: 0
+          type: -1
+          floatValue: 0
+          intValue: 0
+          boolValue: 0
+          stringValue: 
+          vector4Value: {x: 0, y: 0, z: 0, w: 0}
+          objectReference: {fileID: 0}
+          arrayValue:
+            useVariable: 0
+            name: 
+            tooltip: 
+            showInInspector: 0
+            networkSync: 0
+            type: -1
+            objectTypeName: 
+            floatValues: []
+            intValues: 
+            boolValues: 
+            stringValues: []
+            vector4Values: []
+            objectReferences: []
+        fsmArrayParams: []
+        fsmEnumParams: []
+        fsmFloatParams: []
+        fsmIntParams: []
+        fsmBoolParams: []
+        fsmVector2Params: []
+        fsmVector3Params: []
+        fsmColorParams: []
+        fsmRectParams: []
+        fsmQuaternionParams: []
+        stringParams: []
+        byteData: 0000
+        arrayParamSizes: 01000000
+        arrayParamTypes:
+        - HutongGames.PlayMaker.FsmVar
+        customTypeSizes: 
+        customTypeNames: []
+        paramDataType: 18000000120000000c00000027000000270000000100000001000000
+        paramName:
+        - behaviour
+        - methodName
+        - parameters
+        - 
+        - storeResult
+        - everyFrame
+        - manualUI
+        paramDataPos: 00000000000000000000000000000000010000000000000001000000
+        paramByteDataSize: 00000000000000000000000000000000000000000100000001000000
+    events:
+    - name: Yellow
+      isSystemEvent: 0
+      isGlobal: 0
+    - name: FINISHED
+      isSystemEvent: 1
+      isGlobal: 0
+    - name: Green
+      isSystemEvent: 0
+      isGlobal: 0
+    - name: Red
+      isSystemEvent: 0
+      isGlobal: 0
+    - name: Blue
+      isSystemEvent: 0
+      isGlobal: 0
+    globalTransitions: []
+    variables:
+      floatVariables: []
+      intVariables: []
+      boolVariables:
+      - useVariable: 1
+        name: 
+        tooltip: 
+        showInInspector: 0
+        networkSync: 0
+        value: 0
+      - useVariable: 1
+        name: 
+        tooltip: 
+        showInInspector: 0
+        networkSync: 0
+        value: 0
+      stringVariables: []
+      vector2Variables: []
+      vector3Variables: []
+      colorVariables: []
+      rectVariables: []
+      quaternionVariables: []
+      gameObjectVariables:
+      - useVariable: 1
+        name: 
+        tooltip: 
+        showInInspector: 0
+        networkSync: 0
+        value: {fileID: 0}
+      objectVariables: []
+      materialVariables: []
+      textureVariables: []
+      arrayVariables: []
+      enumVariables: []
+      categories:
+      - 
+      variableCategoryIDs: 000000000000000000000000
+    description: 
+    docUrl: 
+    showStateLabel: 0
+    maxLoopCount: 0
+    watermark: 
+    password: 
+    locked: 0
+    manualUpdate: 0
+    outVariableIndices: 
+    keepDelayedEventsOnStateExit: 0
+    preprocessed: 0
+    ExposedEvents: []
+    OutputEvents: []
+    RestartOnEnable: 1
+    ResetVariablesOnEnable: 0
+    EnableDebugFlow: 0
+    EnableBreakpoints: 1
+    editorFlags: 225
+    activeStateName: 
+    mouseEvents: 0
+    handleLevelLoaded: 0
+    handleTriggerEnter2D: 0
+    handleTriggerExit2D: 0
+    handleTriggerStay2D: 0
+    handleCollisionEnter2D: 0
+    handleCollisionExit2D: 0
+    handleCollisionStay2D: 0
+    handleTriggerEnter: 0
+    handleTriggerExit: 0
+    handleTriggerStay: 0
+    handleCollisionEnter: 0
+    handleCollisionExit: 0
+    handleCollisionStay: 0
+    handleParticleCollision: 0
+    handleControllerColliderHit: 0
+    handleJointBreak: 0
+    handleJointBreak2D: 0
+    handleOnGUI: 0
+    handleFixedUpdate: 0
+    handleLateUpdate: 0
+    handleApplicationEvents: 0
+    handleUiEvents: 0
+    handleLegacyNetworking: 0
+    handleAnimatorMove: 0
+    handleAnimatorIK: 0
+  fsmTemplate: {fileID: 0}
+  eventHandlerComponentsAdded: 0
+--- !u!61 &54858499
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!81 &54858515
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+--- !u!114 &54858516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daf4548613651bb4a86c35c19e1f633b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: Intensity
+      Entry: 7
+      Data: 0|System.Collections.Generic.Dictionary`2[[OdorType, Assembly-CSharp],[System.Single,
+        mscorlib]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 1|System.Collections.Generic.EnumEqualityComparer`1[[OdorType, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 8
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 0
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 1
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 2
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 3
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 4
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 5
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 6
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 7
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Fatigue
+      Entry: 7
+      Data: 2|System.Collections.Generic.Dictionary`2[[OdorType, Assembly-CSharp],[System.Single,
+        mscorlib]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 3|System.Collections.Generic.EnumEqualityComparer`1[[OdorType, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 8
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 0
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 1
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 2
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 3
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 4
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 5
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 6
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 3
+      Data: 7
+    - Name: $v
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  BaseVisionSector:
+    Radius: 0
+    Angle: 0
+  Visible: 1
+  BaseHearingRadius: 0
+  Audible: 0
+  Sensitivity: 5
+  SmellableType: 0
+--- !u!114 &5383182608148257463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff05486075971047b0e823a3463cafc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: ProceedingActionCoroutine
+      Entry: 6
+      Data: 
+    - Name: VisionaryActions
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[VisionaryAction, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  IsInProgress: 0
+  ProgressMoveLimit: 0
+  PlayerWant: 0
+--- !u!58 &3409433306172025918
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.5
+--- !u!114 &6061173458691862845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5619d5f75792f3b4a8c93cb517903bda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Corpse: {fileID: 5492109625943206653, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+  DisableOriginGameObject: 1
+  DestroyGameObject: 1
+--- !u!114 &3228705215020366649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0127b218413a65b42889405b208123ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RunThresholdSpeed: 9
+  TriggerBehaviorTreeEvent: 1
+  Stepsound: 1
+--- !u!114 &628250700419910531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 281c547b87a3ecb4a83ab49cd30dec7f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: SoundEventFeedbacks
+      Entry: 6
+      Data: 
+--- !u!114 &3680961832683546298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 501fb58898c061d469e1f038995b8024, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _tags:
+  - {fileID: 11400000, guid: 3e8f660d368bb42469095b4a4e96b6d6, type: 2}
+--- !u!114 &2685585434058802376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e924d5e1d23cf3247b9e65d5548a9b1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: previousHiders
+      Entry: 7
+      Data: 0|System.Collections.Generic.HashSet`1[[FOW.FogOfWarHider, Assembly-CSharp]],
+        System.Core
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+--- !u!82 &3515752992631712203
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -3165942800488051908, guid: 7e984f512e89b60468e829489e8883e3,
+    type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1313902877266060341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1790328835693532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: baff8732cd3074ef88b34f9cc487846d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  prefabId: 8579997841940109920
+  localRefs:
+    _Keys:
+    - {fileID: 11500000, guid: a1f22ecddb5dd4d469e8706bdde623b8, type: 3}
+    - {fileID: 11500000, guid: 9911828c5c74ee641b5017ec3543fc46, type: 3}
+    - {fileID: 11500000, guid: 4b9a8081b65e34d4b9b68a3a042da528, type: 3}
+    - {fileID: 11500000, guid: 11ee66754b4e84843b4778a2ec3cfd68, type: 3}
+    - {fileID: 11500000, guid: bf19aa037ecc4f94d98785cb5b1277e8, type: 3}
+    - {fileID: 11500000, guid: 1d87de10093c73743b26bfa7b7c52c6c, type: 3}
+    - {fileID: 11500000, guid: 5619d5f75792f3b4a8c93cb517903bda, type: 3}
+    - {fileID: 11500000, guid: 27d910f7ebc33bd40b32cc1f2048e78e, type: 3}
+    - {fileID: 11500000, guid: 5bff1b102b096c74ea6f6cfe15f0dc71, type: 3}
+    - {fileID: 11500000, guid: baff8732cd3074ef88b34f9cc487846d, type: 3}
+    - {fileID: 11500000, guid: 6da43522623d4704e979466dc7650b65, type: 3}
+    - {fileID: 11500000, guid: d236f82fd90932049b95ab996533bbc0, type: 3}
+    - {fileID: 11500000, guid: 0127b218413a65b42889405b208123ed, type: 3}
+    - {fileID: 11500000, guid: e924d5e1d23cf3247b9e65d5548a9b1d, type: 3}
+    - {fileID: 11500000, guid: 961a8e301353f914aae1e71952042cfd, type: 3}
+    - {fileID: 11500000, guid: 76f7fcd5979cb2f48b029d81e24131a4, type: 3}
+    - {fileID: 11500000, guid: dea3ffec6299308419bae88354b86d27, type: 3}
+    - {fileID: 11500000, guid: aff05486075971047b0e823a3463cafc, type: 3}
+    - {fileID: 11500000, guid: 1dced418deb4f17418b0c51f197148ff, type: 3}
+    - {fileID: 11500000, guid: fec3dcb9bdd97ce4fa100916729bc96c, type: 3}
+    - {fileID: 11500000, guid: 281c547b87a3ecb4a83ab49cd30dec7f, type: 3}
+    - {fileID: 11500000, guid: f31f6bf82e573424d81a026ac0ced9fc, type: 3}
+    - {fileID: 11500000, guid: 3cf2ac5a343f7714fac3446da0841fbc, type: 3}
+    - {fileID: 11500000, guid: 5db824aae2ba8824f93ec7763ea6c474, type: 3}
+    - {fileID: 11500000, guid: e9b13582d67ab90428d524e9235cf89e, type: 3}
+    - {fileID: 11500000, guid: 10fe32293ea2535408e8d2337aa5bdce, type: 3}
+    - {fileID: 11500000, guid: 4031039273fc4e64696a8f4d8f0dc74f, type: 3}
+    - {fileID: 11500000, guid: 3ed043735747fa34d8190573c308459d, type: 3}
+    - {fileID: 11500000, guid: cb4116ebcb3a83e4d8954a9fdbdb642d, type: 3}
+    - {fileID: 11500000, guid: 5bb4ab75d2727b9419006957578311b3, type: 3}
+    - {fileID: 11500000, guid: fea5bad0e39de084291cd7043f4dc6c4, type: 3}
+    - {fileID: 11500000, guid: 12eaba5060be2c441ae23b5773c12987, type: 3}
+    - {fileID: 11500000, guid: c0cede233d1513c4ca09320198c9bc0e, type: 3}
+    - {fileID: 1384774831, guid: e743331561ef77147ae48cda9bcb8209, type: 3}
+    - {fileID: 11500000, guid: 94c86a4dafb043439ca6a8a4a4680916, type: 3}
+    - {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+    - {fileID: 11500000, guid: ef0e84538b6059d4ab87d82045ee00d4, type: 3}
+    - {fileID: 11500000, guid: 28180e3babb4cfd468cdc033c3819e29, type: 3}
+    - {fileID: 11500000, guid: 501fb58898c061d469e1f038995b8024, type: 3}
+    - {fileID: 11500000, guid: 07c472f5b68f70a459d301fe5626d0ec, type: 3}
+    - {fileID: 11500000, guid: daf4548613651bb4a86c35c19e1f633b, type: 3}
+    - {fileID: 11500000, guid: 74ad36d632c4d4940842609a832c46b1, type: 3}
+    - {fileID: 11500000, guid: f7ed141b5af1d6f40a06628bfb015f49, type: 3}
+    - {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+    - {fileID: 11500000, guid: 0c2c561c1521b3a43b24d17ad43b9c62, type: 3}
+    - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    - {fileID: 2800000, guid: 912c8e8976c06fc46aaca9864b10067e, type: 3}
+    - {fileID: 7400000, guid: 07f2bb15bb458b34cbeb2c8e39321fcd, type: 2}
+    - {fileID: 1199864801, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -232264708, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1324301361, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -49753592, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1116423906, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 905285895, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -9137919336884079553, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+    - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+    - {fileID: 4800000, guid: e260cfa7296ee7642b167f1eb5be5023, type: 3}
+    - {fileID: 4800000, guid: 13c02b14c4d048fa9653293d54f6e0e1, type: 3}
+    - {fileID: 7400000, guid: d5059b06362c20c47a4d94c5006ed93a, type: 2}
+    - {fileID: 1765002420, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 2800000, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -731376151, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 11400000, guid: 2cf92181719b65c4caf4b1d8557fefa6, type: 2}
+    - {fileID: 7400000, guid: 02d168a080df0174c8c3360c9f40cdaf, type: 2}
+    - {fileID: -1762862353, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 224894478, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1579859513670320, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+    - {fileID: -216933230, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 11400000, guid: 041be9722fb10bb46860b33746a9b011, type: 2}
+    - {fileID: -1680763046, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1754642521, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1280582978, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1995013186, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 952556093, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1177758131, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -799540435, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1966508859, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -2062832017, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1868369606, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 711691759, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1187789268, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 1633467721, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 7400000, guid: 775c1adf184bb5f4eb339c6f52cefec2, type: 2}
+    - {fileID: 7400000, guid: 2c7ab75d0fd264e45a61fd010724f21b, type: 2}
+    - {fileID: -1495346535, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 2800000, guid: ffed35495dad9cb4cabe435d54e18802, type: 3}
+    - {fileID: 7400000, guid: 5901edc2881fd124ea2625b6002f653a, type: 2}
+    - {fileID: 1968005718, guid: 8d07f21ad31a5034eb19875c5fab37d3, type: 3}
+    - {fileID: 7400000, guid: ce0b80c2b26fd2e4ca8e399d7b25d327, type: 2}
+    - {fileID: 21300000, guid: 912c8e8976c06fc46aaca9864b10067e, type: 3}
+    - {fileID: 142381487, guid: ffed35495dad9cb4cabe435d54e18802, type: 3}
+    - {fileID: 7400000, guid: d0b089a2bc9649743a57f5b34b57d550, type: 2}
+    - {fileID: 7400000, guid: 6f32ee53601c8eb41b198903677fa781, type: 2}
+    - {fileID: 2800000, guid: 8d07f21ad31a5034eb19875c5fab37d3, type: 3}
+    - {fileID: 7400000, guid: 1ec11b50f6d77554ebf7a5e1bdd9006a, type: 2}
+    - {fileID: -1050769700, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 7400000, guid: f19f152187952414d8e197bdf9756977, type: 2}
+    - {fileID: 9100000, guid: 37835d01ffe1997478bd03129f9ddb56, type: 2}
+    - {fileID: -1320743418, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1381183635, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -908611956, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -2145566744, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -786531005, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -40281717, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 326599752, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -1090838978, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 2095467888, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 2121484774, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+    - {fileID: -1291297567, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: -735081838, guid: 8a8805d7bbf95eb4fa5a380e3ff65cd5, type: 3}
+    - {fileID: 11400000, guid: 3e8f660d368bb42469095b4a4e96b6d6, type: 2}
+    - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+    - {fileID: 7250642208840415524, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 24500006, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: 1313902877266060341}
+    - {fileID: 2800000, guid: 24d23c6dc91458c47a1aee23976c2748, type: 3}
+    - {fileID: 24300002, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: -2273146209696275378, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: -3165942800488051908, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: 6188093399001482564, guid: 01ff16f5bc88d1a40960031f26c2df24, type: 3}
+    - {fileID: 24100000, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: -3783893103257190392, guid: 7e984f512e89b60468e829489e8883e3, type: 2}
+    - {fileID: 21300000, guid: 5be33661ef458c8439e8de9d0bf8de70, type: 3}
+    - {fileID: 1579859513670320, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+    - {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24, type: 3}
+    - {fileID: 1726565153, guid: 4cca23c6c4ad68b4da422ba075aee3e3, type: 3}
+    - {fileID: 2800000, guid: 25b9753eecebc944e9165e467528040f, type: 3}
+    - {fileID: 909281619}
+    - {fileID: 6257030012546818255}
+    - {fileID: 1079679132}
+    - {fileID: 7448060192287171236}
+    - {fileID: 4927325460783110241}
+    - {fileID: 4269314388255140574, guid: 56bc15a7c427c6946a77996f8485bdf7, type: 3}
+    - {fileID: 11400000, guid: 47a0650a51f357140a6c2630ca878194, type: 2}
+    - {fileID: 6188093399001482561, guid: 01ff16f5bc88d1a40960031f26c2df24, type: 3}
+    - {fileID: 11400000, guid: 001eae6b8abc17f4e99937ae8c4b92ef, type: 2}
+    - {fileID: 7161340350666939781, guid: 56bc15a7c427c6946a77996f8485bdf7, type: 3}
+    - {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7, type: 3}
+    - {fileID: 3270323597334916000, guid: 56bc15a7c427c6946a77996f8485bdf7, type: 3}
+    - {fileID: 5717346998998663792}
+    - {fileID: 8300000, guid: d16c65199f048aa4382381f88b73174d, type: 3}
+    - {fileID: 154485419285393761, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 11400000, guid: f66009a283c74474cb54427a8b8d75f9, type: 2}
+    - {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+    - {fileID: 2800000, guid: 52c742e152e83524584a7e7c2bf8873a, type: 3}
+    - {fileID: 21300000, guid: 2d16557e9563b54489220865861025c7, type: 3}
+    - {fileID: 21300000, guid: 9c92d733be9260749ac4828005bb5480, type: 3}
+    - {fileID: 707099403}
+    - {fileID: 672807417393947198, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 7384906691741703231}
+    - {fileID: 707099406}
+    - {fileID: 1079679133}
+    - {fileID: 11400000, guid: bea67c80e5aa4f146b40cdb8420560b4, type: 2}
+    - {fileID: 2734549444361256028, guid: fadd72f33620dd34089410017f18f594, type: 3}
+    - {fileID: 928688477968253092, guid: fadd72f33620dd34089410017f18f594, type: 3}
+    - {fileID: 2800000, guid: 5be33661ef458c8439e8de9d0bf8de70, type: 3}
+    - {fileID: 1790328835693532}
+    - {fileID: 7446279336718095024}
+    - {fileID: 11400000, guid: b53a52fd77679174192e45bc8da748db, type: 2}
+    - {fileID: 2800000, guid: f181e7e79c0489541b4014d70545486c, type: 3}
+    - {fileID: 2800000, guid: 9c92d733be9260749ac4828005bb5480, type: 3}
+    - {fileID: 54858499}
+    - {fileID: 2800000, guid: 4cca23c6c4ad68b4da422ba075aee3e3, type: 3}
+    - {fileID: 2800000, guid: cf974c466ba24164f994cf9e52e28936, type: 3}
+    - {fileID: 2800000, guid: a012c340e4b37b44d9bcf86ac3b204a2, type: 3}
+    - {fileID: 1698629790150760097}
+    - {fileID: 7287725238725374942}
+    - {fileID: 11400000, guid: cf781a852c5d2f740bb9cf890e240400, type: 2}
+    - {fileID: 5492109625943206653, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 11400000, guid: a199ac1e6ebfbc14ab1debe7f88417f1, type: 2}
+    - {fileID: 21300000, guid: f181e7e79c0489541b4014d70545486c, type: 3}
+    - {fileID: -404873332, guid: 26eb62a5e0e910448839661a0866921f, type: 3}
+    - {fileID: 7733391929961545345, guid: fadd72f33620dd34089410017f18f594, type: 3}
+    - {fileID: 677490892, guid: 52c742e152e83524584a7e7c2bf8873a, type: 3}
+    - {fileID: 2532538311890813876, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 2800000, guid: 5ea64993d9c3f0f4291cb78555258a51, type: 3}
+    - {fileID: 11400000, guid: 105ca5718bcef6047a7123395dde37ca, type: 2}
+    - {fileID: 2800000, guid: 2d16557e9563b54489220865861025c7, type: 3}
+    - {fileID: 8529382506217830281, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 1345666009, guid: a8b5008d87a3f9d48a0801a0f2d16be8, type: 3}
+    - {fileID: 54858516}
+    - {fileID: 707099404}
+    - {fileID: 21300000, guid: 0576333bddbe4ab49b4862795c51aed9, type: 3}
+    - {fileID: 2800000, guid: 26eb62a5e0e910448839661a0866921f, type: 3}
+    - {fileID: -1119191100, guid: a012c340e4b37b44d9bcf86ac3b204a2, type: 3}
+    - {fileID: 11400000, guid: 70f91d297554a314d98fb6b6b6b08285, type: 2}
+    - {fileID: 4319614708212260}
+    - {fileID: 21300000, guid: 0b70c2cc5c614f3408a1742b39254121, type: 3}
+    - {fileID: 2800000, guid: f92680e2cbcb6984ba0f79b85bd3c1f4, type: 3}
+    - {fileID: 11400000, guid: 83fc4da39a9739243898146c6d0ee407, type: 2}
+    - {fileID: 11400000, guid: 5b786721dbbe80943b418142c631a823, type: 2}
+    - {fileID: 3409433306172025918}
+    - {fileID: 4417269262889042}
+    - {fileID: 2800000, guid: 0576333bddbe4ab49b4862795c51aed9, type: 3}
+    - {fileID: -1292338109, guid: 25b9753eecebc944e9165e467528040f, type: 3}
+    - {fileID: 11400000, guid: 54c3e8c0cd51fcc4ca83398f84e14760, type: 2}
+    - {fileID: 784568743888418405}
+    - {fileID: 5383182608148257463}
+    - {fileID: 1997364199477008}
+    - {fileID: 11400000, guid: 55bd7c2236ad2a84bbcda9ab4418bc18, type: 2}
+    - {fileID: 6402027276288799767}
+    - {fileID: 2800000, guid: 3b960d58d8b539f46b2c0846ceedcc4a, type: 3}
+    - {fileID: -944628639613478452, guid: 52496460284d21b4ab3bb2d7a1d52109, type: 3}
+    - {fileID: 909281640}
+    - {fileID: 1611482916331346402}
+    - {fileID: 21300000, guid: cf974c466ba24164f994cf9e52e28936, type: 3}
+    - {fileID: 21300000, guid: f92680e2cbcb6984ba0f79b85bd3c1f4, type: 3}
+    - {fileID: 11400000, guid: 91f132464e98f3444944cd42e14e262b, type: 2}
+    - {fileID: 2800000, guid: 0b70c2cc5c614f3408a1742b39254121, type: 3}
+    - {fileID: 54858515}
+    - {fileID: 50838826569141916}
+    - {fileID: 5214907954665274093}
+    - {fileID: 2800000, guid: a8b5008d87a3f9d48a0801a0f2d16be8, type: 3}
+    - {fileID: 3692471224097520278}
+    - {fileID: 63666411, guid: 24d23c6dc91458c47a1aee23976c2748, type: 3}
+    - {fileID: 4134643226637218347}
+    - {fileID: 2481235472352613960}
+    - {fileID: 7350242856967701645, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+    - {fileID: 6061173458691862845}
+    - {fileID: 212503738640729348}
+    - {fileID: -1905852297, guid: 5ea64993d9c3f0f4291cb78555258a51, type: 3}
+    - {fileID: 1370236879480650565}
+    - {fileID: 4458591790828109189}
+    - {fileID: 2384493385886771159}
+    - {fileID: 4930259293889882229}
+    - {fileID: 3228705215020366649}
+    - {fileID: 21300000, guid: 3b960d58d8b539f46b2c0846ceedcc4a, type: 3}
+    - {fileID: 2547131249668354172, guid: 0dc0066bb08bc6145b635b4e90d6eddf, type: 3}
+    - {fileID: 628250700419910531}
+    - {fileID: 3527677762862372529}
+    - {fileID: 3077808531608054523}
+    - {fileID: 4559906614715449864}
+    - {fileID: 3515752992631712203}
+    - {fileID: 3680961832683546298}
+    - {fileID: 2685585434058802376}
+    - {fileID: 1055540464228695517}
+    - {fileID: 4958807678020465568}
+    - {fileID: 5996819748111215718}
+    - {fileID: 11400000, guid: 92124799bcfd24a44a57052c58cb9375, type: 2}
+    - {fileID: 11400000, guid: 95b9482ad0799204da47658041b5f8d1, type: 2}
+    - {fileID: 11400000, guid: c9dbdaa4cc02be24ab9af26a469fa6b8, type: 2}
+    - {fileID: 11400000, guid: 631cb63cae663b84ebcef74f68b3241a, type: 2}
+    _Values: 4f7fbc525fef8075840879d98ac6216c36f7c4fdd57bc35d0e574f0fd43e63664aa3d83033876a7cd188b7d9dd75f901823a50a8121553598c1fd88403a3ef6ab2abbd16dc5003063571e28d3db383675d4d8c99eeba533471c2c97842f36f6189dd7477ccf0222d3d56dd84f8e196289c70e2513088596cfff2665b0c5566240da8fba0c1f4644e6fba5c97ddcf3c6e176b112f2d2e5900bd01764fe6f6666fd12bba5fbbc8093c02fb24ca6d3ed8353312da59ad95402bbae9c308a5f21b7dd009d1f7d6fc8116a3c8323d2206aa7125372523a613770d2d7ea6039290e46c2ace3f151b0fb632b6b7d6ac7480e91fc0ababb58181280b09c6b2152d64fd130af6c6adcb25271ae1d04fac1562ac690f1a1be06162df6d7bba0d885792376685905949b3652e0e8fdcd31b11ea026752db604ff5b94605595f3e9707dee67b7f239c7ae700105790ed0fef383f7755485ac983ce178f3d28a00eacd869f86ec34f9bed4d878051fa20ff7a69924330db1b4ed75392685bde05762d17ce5b2aa787208ad156415684a1dec847fde269521e8a6ed72a9915dfcc8688289de7165d9a8c28447f7658b52c07aa50780a51953eb8642016711dcce4b05ba2dd333d42ade285d7d5f1547cbe7e5e74311f4c8e4051d818b8dc1ff9c9d74d010d9724271a738fd084182be1f30e7703a42306016c359e488a5e2cec8e1381853abb7a9ab809ad1441d87d0d5c6ed4553a8d2f5eebf85e59db30358e80ac26b25fa1155158549f69bf8a379a5f71aea2ff793851fc7b3d26e96c7340dc57ad81f2b364e71279ac9918f834591df25fc09b4652b36f8e1526f7e52c5185628e6ea44f476afbbeb4bcdd1951abd6859833c5940d05469744dbcc335a53b500988f3e50058cf5c85869c2b15e37c1225d93022d083568a7bf85b7e831ecedab313b431b6959cd4754dd103b575e75ad426f819438730cb172d27f072b8abeacced521e02e31ea3c1b7bd3db11fd3300620e95b3660a1aa03d926505159692ed45325b9b3593a84010bb46616194c9516f8294d14a2dfc880346b8d62cba6e01ce34199b617fdbf051efaa7b1e72db616bf035374066fb50217a7d20055142798989da756d0c66f9d18e1c550ba0ebecd596456f6d97db2f9ab96a5866985d4cb6baab8227c88a2525c122962e8b2169b3be9cd257ee6241bf75682101aba324ff790fd12fae902befacf9022d688b0c52cf1c4022329f5b553a23287975e5fb57c01bab135b77f30fa9c6095c4ee9ffb3371af51f92ffe8b503e95d370b50c3ed3e57363f3e9b22ad9a074969a6cedb34ffb08e227e2b824ab50e0c06343a839d62c823374737e81204858a7545f01d18b7d0234692f47b1868ef6e2e35dbe98f6ae49325b16c262a99382e08311c3c5a98ce7842d73414612517595acb16182997f21529b7b73a5263cc45309299d0afce993b57667720948f535b1e9d56a309eab2f535a3ce22052de1c7165386bd39255dc10a551e6f11d63e0b6dfc38c8de7f47eb4d9dccde90bfd3f555d74c0c978cd27d10a0fd563a4c709612d226e3251f7fe45207fb0ef01436fa72947390c8ee8c5e2f1c88dd15d87f6b4138d111cde2f26519177d45e3028f8d7bd37359f891dcc403b5f7d2561c24314dba9666cf511a3b2990e67da68a5c42272da06845be8f29384d519c3300f0eb1e18124729b49b6c03a0b36cab43d5351bd6f3d96efd110d55c1c9246c8a3ea542cab8b4ceadadd20e40128aa44bd2794adc5c74db4c5a061c1681c03818c5fa24e50bce78a824714cc9a1b437fc98464ca0e716145f8335633c5c8a3d4130533851196a3bfc8c6f2f4b6dd48afffb9e5984d0470c862ee13ccaa51a5aa850933be5a59785e115f8325a7eab03e377c630acd7e5a0522f911b2c748118ef2fd762646c8ca9b8a583257de0b1581877a71b26747f12ada996404fe5377aba93bf581f9dffcf36d8004519c3654a52dd651e4f8a102afaee4231eb7f2d05eb2ae9466153b79c618c6b56b26646b4baf6fc7928280b151a7d097317c3b9b1d5c5630002300ae5e376904bed8207e876496418eaa169f09e79131f297a0a704ef23a79bceb7bb122725e5eebdc3595a723e43249b970c980b5397f90d480ff12ff0c0bb894813de6aea6155352c8dbd30d097c471f6d734f13206ee946cbff10756a0a2007337ad21d2355afc4f56b1abefd2c776ef7f67a3dc672d158f91f0cf4f46b2d5e4d0c28290f3fd5c7c424df702e4cfb053a7335396066422eaf6618952510fcb5c02c4e1a446c88a10d182b81f015dee8aca0e601ad3ff52514b5e9f9d674cfb559d0e3f8fd1f4d25aeb90e9b8055e71fc20dbb5990301a8d99bd1eb1be3aff5a06ec2801554429063090825b962eb6df50bf55bcb51a2435368ca12c5917ff0aede7f1d4a87a6e786e71c2ef264b6326819ba82f04131bd856893d1fc27b362836d76713822621871534c553675d1745f0f36e33ca7def4c4d5f4153b31ae7c10b807af4326dc8e52090a85d2e4310b1b670dc48e4117cb561e49a71e15d0fd69b5d8d22aa4bf555a4a031e54a2789b9b08d9b466448c08066729c12382f6c49347fbea6cf17cd0042c68782c62ed16e887ff83f3e5a0603e58b88c59653fd4b99d49e97453d98f89bc0836531734f217e707682287fa64ca83921778b3791c40e646beca03ad3e29892010ab60f80d8574a82ef6038e15553c02822400686b97f03b2233e62
+--- !u!1 &1997364199477008
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4417269262889042}
+  - component: {fileID: 212503738640729348}
+  m_Layer: 0
+  m_Name: Preference
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4417269262889042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997364199477008}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4134643226637218347}
+  m_Father: {fileID: 4319614708212260}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &212503738640729348
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997364199477008}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: -5
+  m_Sprite: {fileID: 21300000, guid: 912c8e8976c06fc46aaca9864b10067e, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1.5, y: 1.5}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &1055540464228695517
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4958807678020465568}
+  - component: {fileID: 5996819748111215718}
+  m_Layer: 13
+  m_Name: ShieldHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4958807678020465568
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055540464228695517}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4319614708212260}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5996819748111215718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055540464228695517}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5db824aae2ba8824f93ec7763ea6c474, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MaxShieldCharge: 0
+  ShieldCharge: 0
+  ShieldChargeTimeCost: 0
+  ShieldRegenPause: 0
+  Charging: 0
+--- !u!1 &3077808531608054523
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3527677762862372529}
+  - component: {fileID: 4559906614715449864}
+  m_Layer: 10
+  m_Name: Revealer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3527677762862372529
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3077808531608054523}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4319614708212260}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+--- !u!114 &4559906614715449864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3077808531608054523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4031039273fc4e64696a8f4d8f0dc74f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ViewRadius: 30
+  SoftenDistance: 1
+  ViewAngle: 120
+  UnobscuredRadius: 0.8
+  Opacity: 1
+  AddCorners: 1
+  RevealHiderInFadeOutZonePercentage: 0.5
+  EyeOffset: 0
+  ShaderEyeOffset: 0
+  VisionHeight: 3
+  VisionHeightSoftenDistance: 1.5
+  SampleHidersAtRevealerHeight: 1
+  CalculateHidersAtHiderHeight: 0
+  ObstacleMask:
+    serializedVersion: 2
+    m_Bits: 2304
+  RaycastResolution: 1
+  ResolveEdge: 1
+  MaxEdgeResolveIterations: 10
+  NumExtraIterations: 4
+  NumExtraRaysOnIteration: 3
+  MaxHidersSampledPerFrame: 50
+  MaxAcceptableEdgeAngleDifference: 0.005
+  EdgeDstThreshold: 0.1
+  DoubleHitMaxAngleDelta: 15
+  StartRevealerAsStatic: 0
+  StaticRevealer: 0
+  FogOfWarID: 0
+  IndexID: 0
+  NumberOfPoints: 0
+  Angles: []
+  Radii: []
+  AreHits: 
+  DebugMode: 0
+  DrawInitialRays: 0
+  SegmentTest: 0
+  DrawExpectedNextPoints: 0
+  DrawIteritiveRays: 0
+  DrawEdgeResolveRays: 0
+  DrawExtraCastLines: 0
+  DrawHiderSamples: 0
+  DebugLogHiderBlockerName: 0
+--- !u!1 &5717346998998663792
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4134643226637218347}
+  - component: {fileID: 3692471224097520278}
+  m_Layer: 10
+  m_Name: Leg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4134643226637218347
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5717346998998663792}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4417269262889042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3692471224097520278
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5717346998998663792}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 142381487, guid: ffed35495dad9cb4cabe435d54e18802, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1.5, y: 1.5}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1001 &4269314387177894466
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4319614708212260}
+    m_Modifications:
+    - target: {fileID: 4269314388255140572, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140574, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_Name
+      value: BlockHandler
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140574, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4269314388255140574, guid: 56bc15a7c427c6946a77996f8485bdf7,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1370236879480650565}
+  m_SourcePrefab: {fileID: 100100000, guid: 56bc15a7c427c6946a77996f8485bdf7, type: 3}
+--- !u!1 &1079679132 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4269314388255140574, guid: 56bc15a7c427c6946a77996f8485bdf7,
+    type: 3}
+  m_PrefabInstance: {fileID: 4269314387177894466}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1370236879480650565
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079679132}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: 5be33661ef458c8439e8de9d0bf8de70, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 3, y: 3}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!4 &1079679133 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4269314388255140575, guid: 56bc15a7c427c6946a77996f8485bdf7,
+    type: 3}
+  m_PrefabInstance: {fileID: 4269314387177894466}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1611482916331346402 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3270323597334916000, guid: 56bc15a7c427c6946a77996f8485bdf7,
+    type: 3}
+  m_PrefabInstance: {fileID: 4269314387177894466}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079679132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bff1b102b096c74ea6f6cfe15f0dc71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1001 &4930967064451257029
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4319614708212260}
+    m_Modifications:
+    - target: {fileID: 1579859513670320, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_Name
+      value: ShootHandler
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7350242856967701645, guid: e676e756220dbf849913cd1babd9c6e4,
+        type: 3}
+      propertyPath: serializationData.Prefab
+      value: 
+      objectReference: {fileID: 7350242856967701645, guid: e676e756220dbf849913cd1babd9c6e4,
+        type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e676e756220dbf849913cd1babd9c6e4, type: 3}
+--- !u!114 &2481235472352613960 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7350242856967701645, guid: e676e756220dbf849913cd1babd9c6e4,
+    type: 3}
+  m_PrefabInstance: {fileID: 4930967064451257029}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4930259293889882229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11ee66754b4e84843b4778a2ec3cfd68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &4927325460783110241 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4274961161357988, guid: e676e756220dbf849913cd1babd9c6e4,
+    type: 3}
+  m_PrefabInstance: {fileID: 4930967064451257029}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4930259293889882229 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1579859513670320, guid: e676e756220dbf849913cd1babd9c6e4,
+    type: 3}
+  m_PrefabInstance: {fileID: 4930967064451257029}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6188093399703830095
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4319614708212260}
+    m_Modifications:
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6188093399001482564, guid: 01ff16f5bc88d1a40960031f26c2df24,
+        type: 3}
+      propertyPath: m_Name
+      value: DischargeHandler
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 01ff16f5bc88d1a40960031f26c2df24, type: 3}
+--- !u!1 &707099403 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6188093399001482564, guid: 01ff16f5bc88d1a40960031f26c2df24,
+    type: 3}
+  m_PrefabInstance: {fileID: 6188093399703830095}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &707099404 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6188093399001482563, guid: 01ff16f5bc88d1a40960031f26c2df24,
+    type: 3}
+  m_PrefabInstance: {fileID: 6188093399703830095}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &707099406 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6188093399001482561, guid: 01ff16f5bc88d1a40960031f26c2df24,
+    type: 3}
+  m_PrefabInstance: {fileID: 6188093399703830095}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707099403}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f22ecddb5dd4d469e8706bdde623b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1001 &7445544496587253760
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4319614708212260}
+    m_Modifications:
+    - target: {fileID: 1579859513670320, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_Name
+      value: MeleeHandler
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 65ecb49767fd69c4da856d1e70ed252c, type: 3}
+--- !u!114 &7384906691741703231 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -9137919336884079553, guid: 65ecb49767fd69c4da856d1e70ed252c,
+    type: 3}
+  m_PrefabInstance: {fileID: 7445544496587253760}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7446279336718095024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28180e3babb4cfd468cdc033c3819e29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &7446279336718095024 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1579859513670320, guid: 65ecb49767fd69c4da856d1e70ed252c,
+    type: 3}
+  m_PrefabInstance: {fileID: 7445544496587253760}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7448060192287171236 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4274961161357988, guid: 65ecb49767fd69c4da856d1e70ed252c,
+    type: 3}
+  m_PrefabInstance: {fileID: 7445544496587253760}
+  m_PrefabAsset: {fileID: 0}
